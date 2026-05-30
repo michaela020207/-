@@ -1,0 +1,79 @@
+/* style.css - Εξωτερικό Αρχείο Μορφοποίησης */
+
+/* Γενικές ρυθμίσεις */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: white;
+    background-color: black;
+}
+
+/* Μορφοποίηση των επικεφαλίδων */
+h1, h2, {
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+h3 {
+	color: black;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Μορφοποίηση των "καρτών" των εκθεμάτων */
+.w3-card {
+    transition: 0.3s;
+    border-radius: 8px;
+}
+
+.w3-card:hover 
+{
+    box-shadow: 0 8px 16px teal;
+}
+
+/* Μορφοποίηση του μενού */
+.w3-bar {
+    background-color: magenta !important;
+}
+
+/* Μορφοποίηση υποσέλιδου */
+footer {
+    background-color: teal !important;
+    color: black;
+    margin-top: 50px;
+}
+
+/* Προσθήκη για κεντράρισμα βίντεο */
+.video-wrapper 
+{
+    display: flex;
+    justify-content: center; /* Οριζόντιο κεντράρισμα */
+    margin: 20px 0;          /* Απόσταση πάνω-κάτω */
+    width: 100%;
+}
+	
+	.scroll-top-btn
+	{
+  position: fixed;        /* Το κρατάει στη θέση του καθώς σκρολάρουμε */
+  bottom: 20px;           /* 20px απόσταση από κάτω */
+  right: 20px;            /* 20px απόσταση από δεξιά */
+  padding: 15px;
+  background-color: magenta; /* Χρώμα φόντου */
+  color: black;            /* Χρώμα κειμένου */
+  text-decoration: none;  /* Αφαιρεί την υπογράμμιση του link */
+  border-radius: 5px;
+  z-index: 1000;          /* Για να είναι πάνω από όλα τα στοιχεία */
+     }
+
+.scroll-top-btn:hover
+ {
+  background-color: white; /* Εφέ hover */
+ }
+ .w3-card {
+    transition: transform 0.3s ease;
+}
+
+.w3-card:hover {
+    transform: scale(1.05); /* Η κάρτα μεγαλώνει ελαφρώς όταν περνάς το ποντίκι */
+    cursor: pointer;
+}
+}
